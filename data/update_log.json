@@ -1,12 +1,12 @@
 {
   "sources": {
     "realtor": {
-      "updated": "2026-12-15T00:50:15Z",
+      "updated": "2026-12-21T14:30:15Z",
       "data_through": "2026-11"
     },
     "fred": {
-      "updated": "2026-12-15T00:50:15Z",
-      "data_through": "2026-12-10"
+      "updated": "2026-12-21T14:30:15Z",
+      "data_through": "2026-12-17"
     },
     "zillow": {
       "updated": "2026-12-15T03:13:52Z",
